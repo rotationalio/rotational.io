@@ -11,7 +11,7 @@ tags: ['Endeavor', 'Open Source', 'AI']
 description: "Turn AI model capability into reliable business systems, tailored to your ops, strategy & constraints, with full control."
 ---
 
-We’ve open sourced [Endeavor](/endeavor/), our AI experimentation and deployment platform. It is **a utility for responsible and trusted AI adoption**.
+We’ve open sourced <a href="https://rotational.ai" target="_blank" rel="noopener noreferrer">Endeavor</a>, our AI experimentation and deployment platform. It is **a utility for responsible and trusted AI adoption**.
 
 Model capability and coding agents are not enough. Neither solves **AI’s trust problem**. You can’t—and shouldn’t—**deploy what you can’t inspect, evaluate, and control**, especially services, products, tools, or tasks others depend on. So we’re giving some of that control back to engineers and organizations who deeply care about responsible, effective, and trusted AI adoption.
 
